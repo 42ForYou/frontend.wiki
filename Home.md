@@ -10,7 +10,7 @@ Welcome to the frontend wiki!
 
 # Commit Convention
 
-[Commit Convention](https://github.com/42ForYou/frontend/wiki/Commit-Convention)
+[Commit Convention](https://github.com/42ForYou/.github-private/blob/main/rules/Commit-Convention.md)
 
 # Development Setting
 
