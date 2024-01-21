@@ -51,6 +51,7 @@ function fibbonacci(n) {
 - **추상화**: 객체지향보다 함수형 방식으로 추상화 권장.
 - **Array-Like 변환**: Array-Like 객체를 Array로 변환하여 고차 함수 사용 권장.
 - **배열 고차 함수 사용**: `map`, `filter`, `reduce` 등 사용 권장. `concat`보다 spread 연산자, `splice`보다 `slice` 사용 고려.-> es6기능으로 구현 
+- **함수 선언문 금지**: 함수 선언문 대신 함수 표현식 및 화살표 함수 사용. 만약 this binding이 필요한 경우 class 사용. 
 
 ### 5. 패턴 및 비동기 처리
 - **패턴 매칭**: 파싱 시 정규 표현식 사용.
