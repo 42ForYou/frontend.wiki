@@ -15,3 +15,7 @@ Welcome to the frontend wiki!
 # Development Setting
 
 [Development Setting](https://github.com/42ForYou/frontend/wiki/Development-Setting)
+
+# SiteMap
+
+[SiteMap](https://github.com/42ForYou/frontend/wiki/SiteMap.md)
